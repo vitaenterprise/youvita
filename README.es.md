@@ -24,13 +24,13 @@ Un cliente no oficial de YouTube para PS Vita que parece parte de la consola. Si
 
 Hace falta una consola con HENkaku o Ensō.
 
-1. Descarga el VPK de [Releases](https://github.com/vitaentrerprise/youvita/releases).
+1. Descarga el VPK de [Releases](https://github.com/vitaenterprise/youvita/releases).
 2. Cópialo a la consola y ábrelo con VitaShell.
 
 Para actualizar, instala la versión nueva encima. El historial, los guardados y los ajustes se conservan.
 
 **Probada en** una PS Vita 2000 con firmware 3.60. Sin probar en PS TV ni en consolas japonesas (○ y ✕ al revés):
-[cuéntanos si la pruebas](https://github.com/vitaentrerprise/youvita/issues).
+[cuéntanos si la pruebas](https://github.com/vitaenterprise/youvita/issues).
 
 ## Controles
 
@@ -64,7 +64,7 @@ El pie de la pantalla dice siempre qué hace cada botón.
 | «Sin conexión» con el wifi encendido | Pulsa el botón PS y vuelve |
 | Nada carga y habla de la fecha | Pon bien la fecha y la hora de la consola |
 | Un plugin estropea la app | Mantén L al abrirla para arrancar sin plugins |
-| Se cierra | Copia `ux0:data/youvita/log.txt` antes de volver a abrirla y [avisa aquí](https://github.com/vitaentrerprise/youvita/issues) |
+| Se cierra | Copia `ux0:data/youvita/log.txt` antes de volver a abrirla y [avisa aquí](https://github.com/vitaenterprise/youvita/issues) |
 
 ## Privacidad
 
@@ -75,7 +75,7 @@ ni búsquedas, pero sí los identificadores de los vídeos abiertos: revísalo a
 ## Compilar
 
 ```bash
-git clone https://github.com/vitaentrerprise/youvita.git && cd youvita
+git clone https://github.com/vitaenterprise/youvita.git && cd youvita
 tools/setup-vitasdk.sh "$HOME/vitasdk"      # solo una vez; Linux
 export VITASDK="$HOME/vitasdk" PATH="$HOME/vitasdk/bin:$PATH"
 cmake -S . -B build && make -C build        # build/youvita.vpk

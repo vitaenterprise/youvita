@@ -2,7 +2,7 @@
 
 **English** · [Español](CONTRIBUTING.es.md) · [Português](CONTRIBUTING.pt-BR.md)
 
-You can test on other consoles (PS TV, Japanese models, PS Vita 1000), [report problems](https://github.com/vitaentrerprise/youvita/issues), write or translate
+You can test on other consoles (PS TV, Japanese models, PS Vita 1000), [report problems](https://github.com/vitaenterprise/youvita/issues), write or translate
 [plugins](docs/plugins.md), or send code. For large changes, open an issue first.
 
 ## Where things are

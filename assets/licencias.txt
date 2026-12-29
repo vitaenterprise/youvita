@@ -4,7 +4,7 @@ YouVita no tiene relacion con Google, YouTube ni Sony.
 YouVita is not affiliated with Google, YouTube or Sony.
 
 YouVita: licencia MIT / MIT license. Codigo completo / Full source code:
-https://github.com/vitaentrerprise/youvita
+https://github.com/vitaenterprise/youvita
 
 Parte del codigo y datos de otros proyectos / Code and data from other projects:
 - VivoTube (motor de video y datos / video and data engine): MIT, abajo / below

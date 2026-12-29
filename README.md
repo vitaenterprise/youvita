@@ -25,13 +25,13 @@ server.
 
 You need a console with HENkaku or Ensō.
 
-1. Download the VPK from [Releases](https://github.com/vitaentrerprise/youvita/releases).
+1. Download the VPK from [Releases](https://github.com/vitaenterprise/youvita/releases).
 2. Copy it to the console and open it with VitaShell.
 
 To update, install the new version over the old one. Your history, saved videos and settings are kept.
 
 **Tested on** a PS Vita 2000 with firmware 3.60. PS TV and Japanese consoles (swapped ○ and ✕) are untested:
-[reports are welcome](https://github.com/vitaentrerprise/youvita/issues).
+[reports are welcome](https://github.com/vitaenterprise/youvita/issues).
 
 ## Controls
 
@@ -65,7 +65,7 @@ The bottom of the screen always shows what each button does.
 | "No connection" with Wi‑Fi on | Press the PS button and come back |
 | Nothing loads and it mentions the date | Set the console's date and time |
 | A plugin breaks the app | Hold L while opening it to start without plugins |
-| It crashes | Copy `ux0:data/youvita/log.txt` before opening it again and [open an issue](https://github.com/vitaentrerprise/youvita/issues) |
+| It crashes | Copy `ux0:data/youvita/log.txt` before opening it again and [open an issue](https://github.com/vitaenterprise/youvita/issues) |
 
 ## Privacy
 
@@ -76,7 +76,7 @@ searches, but it does have the IDs of the videos you opened: check it before sha
 ## Build
 
 ```bash
-git clone https://github.com/vitaentrerprise/youvita.git && cd youvita
+git clone https://github.com/vitaenterprise/youvita.git && cd youvita
 tools/setup-vitasdk.sh "$HOME/vitasdk"      # only once; Linux
 export VITASDK="$HOME/vitasdk" PATH="$HOME/vitasdk/bin:$PATH"
 cmake -S . -B build && make -C build        # build/youvita.vpk
