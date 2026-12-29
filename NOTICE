@@ -1,0 +1,14 @@
+YouVita is an unofficial homebrew app. It is not affiliated with, endorsed by or sponsored by Google, YouTube or Sony.
+YouTube, PlayStation and PS Vita are trademarks of their owners.
+
+It includes or links third-party work under its own licenses. The full list, with license texts, is in
+assets/licencias.txt and ships inside the VPK:
+
+- VivoTube 1.3.4 (motor/): MIT, motor/LICENSE
+- QuickJS-ng and RapidJSON (motor/third_party/): MIT
+- Roboto, Noto Sans and Twemoji (motor/assets/): see the license file next to each one
+- Mozilla CA certificate bundle (motor/assets/cacert.pem): MPL 2.0
+- GNU FriBidi, linked from VitaSDK: LGPL 2.1 or later. The complete source and build steps are in this repository, so the
+  app can be relinked against a modified FriBidi
+- vita2d, curl, Mbed TLS, HarfBuzz, FreeType, libjpeg-turbo, libpng, zlib, bzip2 and Zstandard, linked from VitaSDK
+- SponsorBlock data (optional example plugin): https://sponsor.ajay.app, CC BY-NC-SA 4.0

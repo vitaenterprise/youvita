@@ -1,0 +1,7 @@
+{
+  "api": 1,
+  "nombre": "Sin títulos gritones",
+  "version": "1.0",
+  "autor": "YouVita",
+  "permisos": ["filtrar", "menu"]
+}

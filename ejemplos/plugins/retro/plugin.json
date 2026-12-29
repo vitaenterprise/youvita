@@ -1,0 +1,11 @@
+{
+  "api": 1,
+  "nombre": "Colores retro",
+  "version": "1.0",
+  "autor": "YouVita",
+  "colores": [
+    {"nombre": "Fósforo verde", "color": "#0B5D1E"},
+    {"nombre": "Ámbar", "color": "#8A5200"},
+    {"nombre": "Medianoche", "color": "#141A3C"}
+  ]
+}

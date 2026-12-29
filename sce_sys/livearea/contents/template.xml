@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estilo a3: botón de inicio centrado y tres huecos fijos debajo (frame3 a frame5).
+     Lo que sigue a "psla:" llega a la app: ver App::atiende_livearea. -->
+<livearea style="a3" format-ver="01.03" content-rev="4">
+  <livearea-background>
+    <image>bg0.png</image>
+  </livearea-background>
+  <gate>
+    <startup-image>startup.png</startup-image>
+  </gate>
+  <frame id="frame3" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>seguir_es.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>seguir_pt.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>seguir_pt.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>seguir_en.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+  </frame>
+  <frame id="frame4" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>suscrip_es.png</image>
+      <target>psla:-suscripciones</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>suscrip_pt.png</image>
+      <target>psla:-suscripciones</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>suscrip_pt.png</image>
+      <target>psla:-suscripciones</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>suscrip_en.png</image>
+      <target>psla:-suscripciones</target>
+    </liveitem>
+  </frame>
+  <frame id="frame5" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>buscar_es.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>buscar_pt.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>buscar_pt.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>buscar_en.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+  </frame>
+</livearea>

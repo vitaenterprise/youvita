@@ -1,0 +1,14 @@
+build/
+build-*/
+*.vpk
+*.log
+*.psp2dmp
+.env*
+secrets*
+google_client.json
+account.json
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+.claude/settings.local.json

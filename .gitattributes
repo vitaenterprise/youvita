@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.bin binary
+*.wav binary
+*.jpg binary
+*.png binary
+motor/third_party/** linguist-vendored

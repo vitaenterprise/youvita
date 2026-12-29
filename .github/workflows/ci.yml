@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh tests/run.sh
+  vpk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: VitaSDK
+        run: |
+          tools/setup-vitasdk.sh "$HOME/vitasdk"
+          echo "VITASDK=$HOME/vitasdk" >> "$GITHUB_ENV"
+          echo "$HOME/vitasdk/bin" >> "$GITHUB_PATH"
+      - run: cmake -S . -B build && make -C build -j4
+      - uses: actions/upload-artifact@v7
+        with:
+          name: youvita-vpk
+          path: build/youvita.vpk

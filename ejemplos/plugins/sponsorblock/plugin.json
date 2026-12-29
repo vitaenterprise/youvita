@@ -1,0 +1,8 @@
+{
+  "api": 1,
+  "nombre": "SponsorBlock",
+  "version": "1.0",
+  "autor": "YouVita. Datos: sponsor.ajay.app",
+  "permisos": ["red", "saltar"],
+  "dominios": ["sponsor.ajay.app"]
+}

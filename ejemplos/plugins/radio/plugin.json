@@ -1,0 +1,10 @@
+{
+  "api": 1,
+  "nombre": "Radio y charlas",
+  "version": "1.0",
+  "autor": "YouVita",
+  "filas": [
+    {"nombre": "Lo-fi para estudiar", "buscar": "lofi hip hop mix"},
+    {"nombre": "Charlas TED", "canal": "UCAuUUnT6oDeKwE6v1NGQxug"}
+  ]
+}
