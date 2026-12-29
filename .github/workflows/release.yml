@@ -1,7 +1,7 @@
 name: Release
 
-# Creates a release with the VPK when a `vX.Y.Z` tag is pushed. `vX.Y.Z-rcN` tags are pre-releases, so stores that follow
-# the latest release ignore them: use one to test the exact build on a console first.
+# Creates a release with the VPK when a `vX.Y.Z` tag is pushed. `vX.Y.Z-rcN` tags, to test the exact build on a console,
+# are marked Latest until the first final release exists, and pre-release after that.
 on:
   push:
     tags: ['v*']
@@ -34,5 +34,8 @@ jobs:
           cp build/youvita.vpk "$vpk"
           { cat "$notes"; echo; echo "## Checksum"; echo; echo '```'; sha256sum "$vpk"; echo '```'; } > "$RUNNER_TEMP/notes.md"
           kind=--latest
-          if [[ "$TAG" == *-* ]]; then kind=--prerelease; fi
+          if [[ "$TAG" == *-* ]]; then
+            finals=$(gh release list --limit 100 --json tagName --jq '[.[] | select(.tagName | contains("-") | not)] | length')
+            [ "$finals" = 0 ] || kind=--prerelease
+          fi
           gh release create "$TAG" "$vpk" --verify-tag --title "YouVita $TAG" --notes-file "$RUNNER_TEMP/notes.md" $kind

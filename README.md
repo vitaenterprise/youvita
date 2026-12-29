@@ -17,8 +17,10 @@ server.
 - [Plugins](docs/plugins.md): colours, Home rows, languages, and small scripts such as SponsorBlock.
 - English, Spanish and Portuguese.
 
-| Keyboard | Settings |
+| Home | Player |
 |---|---|
+| ![Home](docs/media/home.jpg) | ![Player](docs/media/player.jpg) |
+| **Keyboard** | **Settings** |
 | ![Keyboard](docs/media/keyboard.jpg) | ![Settings](docs/media/settings.jpg) |
 
 ## Install

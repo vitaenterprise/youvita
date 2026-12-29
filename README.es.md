@@ -16,8 +16,10 @@ Un cliente no oficial de YouTube para PS Vita que parece parte de la consola. Si
 - [Plugins](docs/plugins.es.md): colores, filas de Inicio, idiomas y pequeños programas como SponsorBlock.
 - Español, inglés y portugués.
 
-| Teclado | Ajustes |
+| Inicio | Vídeo |
 |---|---|
+| ![Inicio](docs/media/home.jpg) | ![Vídeo](docs/media/player.jpg) |
+| **Teclado** | **Ajustes** |
 | ![Teclado](docs/media/keyboard.jpg) | ![Ajustes](docs/media/settings.jpg) |
 
 ## Instalar
