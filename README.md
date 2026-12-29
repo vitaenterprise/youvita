@@ -1,25 +1,45 @@
-# YouVita
+<div align="center">
 
-**English** · [Español](README.es.md) · [Português](README.pt-BR.md)
+<h1><img src="docs/media/logo.png" alt="YouVita" width="560"></h1>
 
-An unofficial YouTube client for PS Vita that looks and feels like part of the console. No Google account and no companion
-server.
+**Your YouTube, at home on the PS Vita. 720p60, buttons or touch, no Google account.**
 
-![YouVita on the LiveArea](docs/media/livearea.jpg)
+[![CI](https://img.shields.io/github/actions/workflow/status/vitaenterprise/youvita/ci.yml?branch=main&label=CI)](https://github.com/vitaenterprise/youvita/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/vitaenterprise/youvita?include_prereleases)](https://github.com/vitaenterprise/youvita/releases)
+[![Downloads](https://img.shields.io/github/downloads/vitaenterprise/youvita/total)](https://github.com/vitaenterprise/youvita/releases)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PS Vita](https://img.shields.io/badge/PS%20Vita-HENkaku%20%7C%20Ens%C5%8D-1159B8)](#install)
+
+English · [Español](README.es.md) · [Português](README.pt-BR.md)
+
+<img src="docs/media/hero.jpg" alt="YouVita running on a handheld console, showing its Home screen" width="800">
+
+[**Download the VPK**](https://github.com/vitaenterprise/youvita/releases/latest) · [Install](#install) · [Controls](#controls) · [Plugins](docs/plugins.md) · [Contribute](CONTRIBUTING.md)
+
+</div>
+
+An unofficial YouTube client built for the console: it looks like part of the system, uses all of its buttons and
+decodes video with its own hardware. It talks to YouTube directly, without a companion server.
+
+> **Status:** stable on a **PS Vita 2000 with firmware 3.60**. PS TV and other models need testing:
+> [tell us how it goes](https://github.com/vitaenterprise/youvita/issues).
 
 ## Features
 
-- Video up to **720p at 60 fps**, decoded by the console's hardware.
-- Home, search with suggestions, channels, comments, saved videos and history.
-- Subscriptions stored on the console. Import them from Google Takeout or NewPipe.
-- Subtitles, playback speed and quality. Videos resume where you left them.
-- Everything works with buttons only or touch only.
-- [Plugins](docs/plugins.md): colours, Home rows, languages, and small scripts such as SponsorBlock.
-- English, Spanish and Portuguese.
+- **720p at 60 fps**, decoded by the console's hardware.
+- **Buttons or touch**: everything works with either one alone.
+- **The list stays with you**: watch a video next to the list it came from, or in full screen.
+- **Search** with its own keyboard and suggestions as you type.
+- **Subscriptions without an account**, stored on the console. Import them from Google Takeout or NewPipe.
+- **Pick up where you left off**: history, saved videos and resume, also from the LiveArea.
+- **Subtitles, speed, quality and comments.**
+- **[Plugins](docs/plugins.md)**: colours, Home rows, languages, and small scripts such as SponsorBlock.
+- **Private**: no telemetry; your data stays on the memory card.
+- **English, Spanish and Portuguese.**
 
-| Home | Player |
+| Player | LiveArea |
 |---|---|
-| ![Home](docs/media/home.jpg) | ![Player](docs/media/player.jpg) |
+| ![Player](docs/media/player.jpg) | ![LiveArea](docs/media/livearea.jpg) |
 | **Keyboard** | **Settings** |
 | ![Keyboard](docs/media/keyboard.jpg) | ![Settings](docs/media/settings.jpg) |
 

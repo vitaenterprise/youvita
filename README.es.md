@@ -1,24 +1,45 @@
-# YouVita
+<div align="center">
 
-[English](README.md) · **Español** · [Português](README.pt-BR.md)
+<h1><img src="docs/media/logo.png" alt="YouVita" width="560"></h1>
 
-Un cliente no oficial de YouTube para PS Vita que parece parte de la consola. Sin cuenta de Google y sin servidor intermedio.
+**Tu YouTube, como en casa en la PS Vita. 720p60, botones o táctil, sin cuenta de Google.**
 
-![YouVita en el LiveArea](docs/media/livearea.jpg)
+[![CI](https://img.shields.io/github/actions/workflow/status/vitaenterprise/youvita/ci.yml?branch=main&label=CI)](https://github.com/vitaenterprise/youvita/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/vitaenterprise/youvita?include_prereleases)](https://github.com/vitaenterprise/youvita/releases)
+[![Downloads](https://img.shields.io/github/downloads/vitaenterprise/youvita/total)](https://github.com/vitaenterprise/youvita/releases)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PS Vita](https://img.shields.io/badge/PS%20Vita-HENkaku%20%7C%20Ens%C5%8D-1159B8)](#instalar)
+
+[English](README.md) · Español · [Português](README.pt-BR.md)
+
+<img src="docs/media/hero.jpg" alt="YouVita en una consola portátil, con su pantalla de Inicio" width="800">
+
+[**Descargar el VPK**](https://github.com/vitaenterprise/youvita/releases/latest) · [Instalar](#instalar) · [Controles](#controles) · [Plugins](docs/plugins.es.md) · [Colaborar](CONTRIBUTING.es.md)
+
+</div>
+
+Un cliente no oficial de YouTube hecho para la consola: parece parte del sistema, aprovecha todos sus botones y decodifica
+el vídeo con su propio hardware. Habla con YouTube directamente, sin servidor intermedio.
+
+> **Estado:** estable en una **PS Vita 2000 con firmware 3.60**. Falta probarla en PS TV y otros modelos:
+> [cuéntanos qué tal](https://github.com/vitaenterprise/youvita/issues).
 
 ## Qué hace
 
-- Vídeo hasta **720p a 60 imágenes por segundo**, decodificado por el hardware de la consola.
-- Inicio, búsqueda con sugerencias, canales, comentarios, guardados e historial.
-- Suscripciones guardadas en la consola. Se importan de Google Takeout o NewPipe.
-- Subtítulos, velocidad y calidad. Los vídeos siguen donde los dejaste.
-- Todo funciona solo con botones o solo con el dedo.
-- [Plugins](docs/plugins.es.md): colores, filas de Inicio, idiomas y pequeños programas como SponsorBlock.
-- Español, inglés y portugués.
+- **720p a 60 imágenes por segundo**, decodificado por el hardware de la consola.
+- **Botones o táctil**: todo funciona solo con uno de los dos.
+- **La lista sigue contigo**: mira un vídeo junto a la lista de la que salió, o a pantalla completa.
+- **Búsqueda** con teclado propio y sugerencias mientras escribes.
+- **Suscripciones sin cuenta**, guardadas en la consola. Se importan de Google Takeout o NewPipe.
+- **Sigue donde lo dejaste**: historial, guardados y continuar, también desde el LiveArea.
+- **Subtítulos, velocidad, calidad y comentarios.**
+- **[Plugins](docs/plugins.es.md)**: colores, filas de Inicio, idiomas y pequeños programas como SponsorBlock.
+- **Privada**: sin telemetría; tus datos se quedan en la tarjeta.
+- **Español, inglés y portugués.**
 
-| Inicio | Vídeo |
+| Vídeo | LiveArea |
 |---|---|
-| ![Inicio](docs/media/home.jpg) | ![Vídeo](docs/media/player.jpg) |
+| ![Vídeo](docs/media/player.jpg) | ![LiveArea](docs/media/livearea.jpg) |
 | **Teclado** | **Ajustes** |
 | ![Teclado](docs/media/keyboard.jpg) | ![Ajustes](docs/media/settings.jpg) |
 
