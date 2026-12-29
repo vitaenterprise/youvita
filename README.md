@@ -45,7 +45,7 @@ decodes video with its own hardware. It talks to YouTube directly, without a com
 
 ## Install
 
-You need a console with HENkaku or Ensō.
+You need a console with HENkaku or Ensō and **Enable Unsafe Homebrew** turned on in HENkaku Settings.
 
 1. Download the VPK from [Releases](https://github.com/vitaenterprise/youvita/releases).
 2. Copy it to the console and open it with VitaShell.

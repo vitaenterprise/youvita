@@ -45,7 +45,7 @@ vídeo com o próprio hardware. Fala direto com o YouTube, sem servidor intermed
 
 ## Instalar
 
-É preciso um console com HENkaku ou Ensō.
+É preciso um console com HENkaku ou Ensō e ativar **Enable Unsafe Homebrew** em HENkaku Settings.
 
 1. Baixe o VPK em [Releases](https://github.com/vitaenterprise/youvita/releases).
 2. Copie para o console e abra com o VitaShell.
